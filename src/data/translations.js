@@ -12,6 +12,7 @@ const translations = {
     addExperience: "Add Experience",
     addEducation: "Add Education",
     addSkill: "Add Skill",
+    addPortfolio: "Add Portfolio",
   },
   es: {
     editor: "Editor",
@@ -24,6 +25,7 @@ const translations = {
     addExperience: "Agregar experiencia",
     addEducation: "Agregar educación",
     addSkill: "Agregar habilidad",
+    addPortfolio: "Add Portfolio",
   },
   fr: {
     editor: "Éditeur",
@@ -36,6 +38,7 @@ const translations = {
     addExperience: "Ajouter une expérience",
     addEducation: "Ajouter un diplôme",
     addSkill: "Ajouter une compétence",
+    addPortfolio: "Add Portfolio",
   },
 };
 
